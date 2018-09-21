@@ -1,1 +1,2 @@
-Welcome to the nomadeducation-sdk-js wiki!
+Welcome to the Nomad Education SDK wiki!
+Just go to the reference page :)
